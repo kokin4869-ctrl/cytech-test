@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: sans-serif; }
+header { background: pink; padding: 16px; text-align: center; }
+header h1, header h2 { margin: 0; }
+.layout { display: flex; min-height: 320px; }
+.sidebar { background: aquamarine; width: 28%; padding: 24px 10px; }
+.sidebar ul { padding-left: 30px; }
+main { background: cornsilk; flex: 1; padding: 40px 24px; min-width: 0; }
+table { border: 3px solid gray; border-spacing: 2px; }
+th, td { border: 1px solid gray; padding: 4px; }
+th { white-space: nowrap; }
+.contact-table input { max-width: 100%; }
+.contact-table textarea { max-width: 100%; }
+.actions { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; margin-top: 8px; }
+footer { background: lightgray; padding: 20px; min-height: 75px; }
+@media (max-width: 650px) {
+    .layout { flex-direction: column; }
+    .sidebar { width: 100%; }
+    main { padding: 20px 10px; }
+}
+
+.contact-table, .confirm-table { margin: 0 auto; }
+#contactForm > input[type="submit"] { display: block; margin: 8px 0 0 auto; }
+.sidebar { display: flex; align-items: center; }
